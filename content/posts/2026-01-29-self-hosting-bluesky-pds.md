@@ -8,28 +8,17 @@ aliases:
   - '/index.php/2026/01/29/self-hosting-bluesky-pds/'
 ---
 
-I've been sitting on a Bluesky Personal Data Server (PDS) for a few months now. A few of my privacy-nerd friends were asking if anyone had tried to set one up, and I like setting stuff up, so I did.  Finally getting around to documenting the thing. I put together a guide for others who want to do something similar: [bluesky-pds-guide](https://github.com/swantron/bluesky-pds-guide).
+I've been sitting on a Bluesky Personal Data Server (PDS) for a few months now. A few of my privacy-nerd friends were asking if anyone had tried to set one up, and I like setting stuff up, so I did. Finally getting around to documenting the thing.
 
-## Why the AT Protocol?
+## Why Bother
 
-The AT Protocol (Authenticated Transfer Protocol) was created by the Bluesky team. When you use Twitter or Facebook, your data lives on their servers. You're locked in. A platform changes policies, gets acquired, shuts down.. you lose everything.
+On Twitter or Facebook your data lives on their servers. The AT Protocol lets you run your own server instead.. your posts, follows, and media live there, and you can move without losing your identity. Basically how email works. Gmail or your own mail server, you can still email anyone.
 
-The AT Protocol flips this. Instead of one company owning everyone's data, you can run your own Personal Data Server (PDS). Your posts, follows, and media live on your server. You can move between PDS providers, or run your own, without losing your identity.
+Bluesky started sidling away from their open stance a bit, my friends got nervous, so here we are.
 
-It's basically how email works. You can have Gmail or run your own mail server, but you can still email anyone. The AT Protocol brings that same interoperability to social media. It's the antidote to the 'walled garden' junk we've been dealing with for a decade.  Bluesky started sidling away from their open stance a bit, my friends got nervous, so here we are.
+## My Setup
 
-## My Setup: jswan.dev on Digital Ocean
-
-I set up a PDS at `jswan.dev`. Running:
-
-| Component | Choice |
-| --- | --- |
-| **Host** | Digital Ocean ($6/mo) |
-| **Domain** | jswan.dev |
-| **Engine** | Docker + Caddy |
-| **Storage** | SQLite + Local Disk |
-
-Setup was straightforward. The official Bluesky installer handles most of it.. sets up Docker, configures Caddy for TLS certificates, gets everything running. Main work was configuring DNS records (A record for root domain, wildcard for subdomains) and running through installer prompts.
+I set up a PDS at `jswan.dev` on a $6 DigitalOcean droplet. The official Bluesky installer handles most of it.. Docker, Caddy for TLS, gets everything running. The main work was DNS (an A record for the root, a wildcard for subdomains) and clicking through the installer prompts.
 
 ![](/uploads/2026/01/jswan-dev-atprotocol.png)
 
@@ -37,38 +26,14 @@ Once it was up, I created an account: `@com.jswan.dev`. Handle format is `userna
 
 ![](/uploads/2026/01/bsky-handle.png)
 
-## The Guide
+There wasn't a decent start-to-finish guide when I did this, so I wrote one: [bluesky-pds-guide](https://github.com/swantron/bluesky-pds-guide). Domain, droplet, DNS on a few different registrars, email, upkeep. Writing it forced me to make the process reproducible. Hopefully it saves somebody some debug time.
 
-After going through the setup, I realized there wasn't a decent guide that walked through everything start to finish. So I made one.
+All in, it's around $100 a year: the domain, the droplet, and email I was already paying for.
 
-It covers:
-- Prerequisites (domain, VPS, email service)
-- Setting up a Digital Ocean droplet
-- DNS configuration for multiple providers (Squarespace, Namecheap, Cloudflare, GoDaddy)
-- Step-by-step installation
-- Email/SMTP setup
-- Maintenance and updates
-- Troubleshooting common issues
+## I Don't Really Use It
 
-Written for people who are technical but maybe haven't self-hosted much.
+I've set up this whole infrastructure, and I'm not really posting on social media. Not my thing.
 
-## The Reality: I Don't Really Use It
+That's fine. The point was learning how federated protocols work and having the infrastructure if I want it. If friends want accounts, I can give them invites. The data lives on my server, even if that data is currently just me posting a sweet link to a swantron blog post once every three months.
 
-I have a Bluesky account at `@com.jswan.dev`, and I've set up this whole infrastructure, but I'm not really posting on social media. Not my thing.
-
-But that's fine. The point wasn't necessarily to become an active Bluesky user. The point was learning how federated protocols work, understanding how to set up and maintain a service, and having the infrastructure if I want it. If friends want accounts, I can give them invites. The data lives on my server, even if that data is currently just me posting a sweet link to a swantron blog post once every three months.
-
-Creating the guide was valuable.. forced me to think through the process clearly and make it reproducible. Hopefully it saves somebody debug time.
-
-## The Cost
-
-Running your own PDS:
-- Domain: $10-15/year (if you don't already have one)
-- VPS: $6-12/month (DO is my go-to but there are a lot of options)
-- Email: Free tier available (Resend, SendGrid) but I still use GSuite 
-
-Total: around $100/year.
-
-If you're interested in setting up your own PDS, check out the guide: [github.com/swantron/bluesky-pds-guide](https://github.com/swantron/bluesky-pds-guide). 
-
-Self-host your identity.  It's cheap and probably a good thing to do.
+*Update, Nov 25: moved it off DigitalOcean to a free-tier Google Cloud VM. Same handle, same data, cheaper.*

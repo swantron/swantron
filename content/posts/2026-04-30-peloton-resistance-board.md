@@ -3,7 +3,7 @@ id: 1012
 title: 'The Covid Bike: 3,500 Rides Later'
 date: 2026-04-30T00:00:00+00:00
 slug: 'peloton-resistance-board-replacement'
-description: 'Six years and 3,500 sessions later, the resistance sensor finally gave out. Peloton wanted a tech. I kept the labor fee.'
+description: "Six years and 3,500 sessions in, the resistance sensor on our original Peloton gave out. I swapped the board myself."
 featured_image: '/uploads/2026/04/peloton-resistance-board.jpg'
 ---
 

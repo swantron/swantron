@@ -3,7 +3,7 @@ id: 1013
 title: 'Shrinking third-party containers without touching a Dockerfile'
 date: 2026-06-01T00:00:00+00:00
 slug: 'minifier-cli'
-description: "A Go tool born out of ProdSec vuln noise on third-party images we run on k8s but don't own.. observes runtime file access, rebuilds from scratch with only what's needed."
+description: "A Go tool that watches which files a container actually uses at runtime and rebuilds the image with only those."
 featured_image: '/uploads/2026/06/minifier-cli-terminal.png'
 ---
 

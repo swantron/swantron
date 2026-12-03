@@ -3,7 +3,7 @@ id: 1014
 title: 'Watchtron: Did the Deploy Actually Work?'
 date: 2026-06-15T00:00:00+00:00
 slug: 'watchtron'
-description: "A green checkmark means the pipeline exited 0. watchtron fires synthetic traffic at the live site after a deploy and fails it unless the new build proves it's serving real requests."
+description: "After each deploy, send some test traffic at the live site and check that the new build is the one answering."
 featured_image: '/uploads/2026/06/watchtron-dashboard.png'
 ---
 
