@@ -11,7 +11,7 @@ Ocarina of Time on the Switch 2? Conquered it.
 
 ![Link driving the Master Sword into Ganon in Ocarina of Time on a Switch 2](/uploads/2026/12/ocarina-switch-2-ganon.jpg)
 
-Ganon blood.
+Check out the Ganon blood. On the 3DS it was green. On the Switch 2 it's a purple-y red. I bet someone is outraged on Reddit.
 
 This used to be a tradition around here. [Ocarina in 2011](/2011/06/28/nerd-bucket-list/), with a self portrait in front of the end screen. [Twilight Princess](/2011/11/27/conquered-it/) later that year. [Skyward Sword](/2012/10/06/legend-of-zeltron/) after a nine month parenting hiatus. [Majora's Mask](/2016/01/10/zelda-3d/) in 2016, a post that was three words and a picture.
 
