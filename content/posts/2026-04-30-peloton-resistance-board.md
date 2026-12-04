@@ -11,7 +11,7 @@ I wasn't a spin dude before Covid, and I still don't really claim to be now. In 
 
 We finally succeeded.  I guess we're spin dudes.
 
-The resistance started jumping around and acting erratic a few weeks ago. Peloton support tried to tell me I needed a technician to install a new monitor cable. No on the tech, and sensor cable in the mail. I got ansty and contacted support the following day, and was able to talk them into selling me the sensor board.. again declining the tech after repeatedly acknowledging I would void my five year lapsed warranty.
+The resistance started jumping around and acting erratic a few weeks ago. Peloton support tried to tell me I needed a technician to install a new monitor cable. No on the tech, and sensor cable in the mail. I got antsy and contacted support the following day, and was able to talk them into selling me the sensor board.. again declining the tech after repeatedly acknowledging I would void my five year lapsed warranty.
 
 ![Peloton resistance sensor board and cable assembly](/uploads/2026/04/peloton-resistance-board.jpg)
 
