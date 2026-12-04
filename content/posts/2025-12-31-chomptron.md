@@ -11,7 +11,7 @@ aliases:
 
 Do you hate cooking blogs? Sure, we all do..
 
-Inane story, some ads, ingredient somewhere, more adds, quatities somewhere else, another ad.  Like and subscribe..
+Inane story, some ads, ingredient somewhere, more ads, quantities somewhere else, another ad.  Like and subscribe..
 
 It is embarrassing to say that I bought the domain name with that sort of thing in mind. I have some of our go-tos in texts from Katie and others that I have emailed to myself (from texts from Katie). I parked some stuff on WordPress and promptly remembered that I hate WordPress about as much as I hate cooking blogs. We know what we have and what we like.. it wasn't a very practical idea. No reason to host that sort of thing.
 

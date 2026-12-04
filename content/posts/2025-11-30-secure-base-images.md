@@ -42,7 +42,3 @@ The workflow does the heavy lifting:
 ![Published to Docker Hub with latest and version tags](/uploads/2025/11/secure-base-dockerhub.png)
 
 Source: [https://github.com/swantron/secure-base-images](https://github.com/swantron/secure-base-images)
-
-Docker Hub: `swantron/secure-base:latest`
-
-The [QUICKSTART.md](https://github.com/swantron/secure-base-images/blob/main/QUICKSTART.md) gets you from zero to published in about 10 minutes.
