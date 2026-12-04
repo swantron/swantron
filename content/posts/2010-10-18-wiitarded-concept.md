@@ -1,10 +1,11 @@
 ---
 id: 669
-title: 'Wiitarded Concept'
+title: 'Lego Wiimote'
 date: 2010-10-18T17:37:42+00:00
-slug: 'wiitarded-concept'
+slug: 'lego-wiimote'
 featured_image: '/uploads/2010/10/lego_wimote.jpg'
 aliases:
+  - '/2010/10/18/wiitarded-concept/'
   - '/index.php/2010/10/18/wiitarded-concept/'
 ---
 

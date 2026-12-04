@@ -1,5 +1,6 @@
 ---
 id: 547
+draft: true
 title: 'Time is of the Essence.  Indeed.'
 date: 2010-04-21T16:54:31+00:00
 slug: 'time-is-of-the-essence-indeed'

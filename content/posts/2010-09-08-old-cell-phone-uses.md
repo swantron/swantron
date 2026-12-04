@@ -1,5 +1,6 @@
 ---
 id: 650
+draft: true
 title: 'Old Cell Phone Uses'
 date: 2010-09-08T16:39:57+00:00
 slug: 'old-cell-phone-uses'

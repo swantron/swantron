@@ -1,5 +1,6 @@
 ---
 id: 656
+draft: true
 title: 'How Fiber Optics Work'
 date: 2010-09-17T19:23:20+00:00
 slug: 'how-fiber-optics-work'

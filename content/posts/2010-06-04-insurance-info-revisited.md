@@ -1,5 +1,6 @@
 ---
 id: 588
+draft: true
 title: 'Insurance Info Revisited'
 date: 2010-06-04T18:59:59+00:00
 slug: 'insurance-info-revisited'

@@ -1,5 +1,6 @@
 ---
 id: 746
+draft: true
 title: 'Seiko Solar Watches'
 date: 2011-04-19T09:24:50+00:00
 slug: 'seiko-solar-watches'

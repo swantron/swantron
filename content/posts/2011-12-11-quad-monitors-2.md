@@ -1,5 +1,6 @@
 ---
 id: 861
+draft: true
 title: 'Quad Monitors'
 date: 2011-12-11T21:32:12+00:00
 slug: 'quad-monitors'

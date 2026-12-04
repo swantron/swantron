@@ -1,5 +1,6 @@
 ---
 id: 699
+draft: true
 title: 'Celebrity Insurance Policies'
 date: 2010-12-30T15:47:10+00:00
 slug: 'celebrity-insurance-policies'

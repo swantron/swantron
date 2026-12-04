@@ -1,5 +1,6 @@
 ---
 id: 609
+draft: true
 title: '4th of July Flags'
 date: 2010-06-28T17:13:13+00:00
 slug: '4th-of-july-flags'

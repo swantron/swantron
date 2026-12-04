@@ -1,5 +1,6 @@
 ---
 id: 648
+draft: true
 title: 'Discount Tech Time'
 date: 2010-09-02T15:44:21+00:00
 slug: 'discount-tech-time'

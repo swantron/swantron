@@ -1,9 +1,10 @@
 ---
 id: 130
-title: 'Retardation'
+title: 'Sidney versus Sydney'
 date: 2006-12-30T03:05:28+00:00
-slug: 'retardation'
+slug: 'sidney-versus-sydney'
 aliases:
+  - '/2006/12/30/retardation/'
   - '/index.php/2006/12/30/retardation/'
 ---
 

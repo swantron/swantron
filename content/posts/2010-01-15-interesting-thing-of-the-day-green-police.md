@@ -1,5 +1,6 @@
 ---
 id: 460
+draft: true
 title: 'Interesting Thing of the Day: Green Police'
 date: 2010-01-15T14:58:50+00:00
 slug: 'interesting-thing-of-the-day-green-police'

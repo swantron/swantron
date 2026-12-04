@@ -1,5 +1,6 @@
 ---
 id: 601
+draft: true
 title: 'Kodak Easy Share'
 date: 2010-06-18T15:55:59+00:00
 slug: 'kodak-easy-share'

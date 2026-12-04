@@ -1,5 +1,6 @@
 ---
 id: 931
+draft: true
 title: 'Android Spy App'
 date: 2012-08-14T09:14:40+00:00
 slug: 'android-spy-app'

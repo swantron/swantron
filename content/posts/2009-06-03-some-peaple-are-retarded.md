@@ -1,10 +1,11 @@
 ---
 id: 355
-title: 'Some Peaple are Retarded'
+title: "Some Peaple Can't Spell"
 date: 2009-06-03T13:49:52+00:00
-slug: 'some-peaple-are-retarded'
+slug: 'some-peaple-cant-spell'
 featured_image: '/uploads/2009/06/trailer.JPG'
 aliases:
+  - '/2009/06/03/some-peaple-are-retarded/'
   - '/index.php/2009/06/03/some-peaple-are-retarded/'
 ---
 

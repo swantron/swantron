@@ -1,5 +1,6 @@
 ---
 id: 717
+draft: true
 title: 'Military Watch Technology'
 date: 2011-02-22T08:34:19+00:00
 slug: 'military-watch-technology'

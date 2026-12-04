@@ -1,5 +1,6 @@
 ---
 id: 633
+draft: true
 title: 'Samsung Vibrant Info'
 date: 2010-08-04T17:55:14+00:00
 slug: 'samsung-vibrant-info'

@@ -1,5 +1,6 @@
 ---
 id: 872
+draft: true
 title: 'Rural Satellite Internet'
 date: 2012-01-03T19:35:27+00:00
 slug: 'rural-satellite-internet'
