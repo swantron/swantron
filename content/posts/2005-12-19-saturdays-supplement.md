@@ -20,4 +20,4 @@ This shot may help to explain what led to the HatShop (ShirtShop?) Dance Party '
 
 ![](/uploads/legacy/sb4.jpg)
 
-Tony had plated over a dozen [Jell-o shots. I think he \*ate them all.](http://bouncerblog.com/2005/11/04/this-experiment-is-about-5-days-too-late/)
+Tony had plated over a dozen Jell-o shots. I think he \*ate them all. (link removed, bouncerblog.com is long gone)

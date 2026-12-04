@@ -7,4 +7,4 @@ aliases:
   - '/index.php/2007/05/10/helicopter-antics/'
 ---
 
-<embed flashvars="autostart=false&token=844_1178669945" height="370" name="index" pluginspage="http://www.macromedia.com/go/getflashplayer" scale="showall" src="http://www.liveleak.com/player.swf" type="application/x-shockwave-flash" width="450"></embed>Hmmm...weird. Watch the landing. I have to think about this for a while. 
+*[Flash video removed (LiveLeak)]* Hmmm...weird. Watch the landing. I have to think about this for a while. 
