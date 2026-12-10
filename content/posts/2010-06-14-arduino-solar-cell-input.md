@@ -8,7 +8,7 @@ aliases:
   - '/index.php/2010/06/14/arduino-solar-cell-input/'
 ---
 
-Here we go. As I [mentioned a few days ago](https://swantron.com/solar-panel-led-set-up/), I'm horsing around with analog input to my Arduino, in the form of input via a solar cell. For the win. It turns out, that I'm getting far better with my casual electronics experimentation...I will chalk this one up as a win...My basic set-up is this...Radio Shack solar cell, breadboard, florescent light source, Arduino, and a notebook.
+Here we go. As I [mentioned a few days ago](https://swantron.com/2010/06/12/solar-panel-led-set-up/), I'm horsing around with analog input to my Arduino, in the form of input via a solar cell. For the win. It turns out, that I'm getting far better with my casual electronics experimentation...I will chalk this one up as a win...My basic set-up is this...Radio Shack solar cell, breadboard, florescent light source, Arduino, and a notebook.
 
 ### Step 1: Gauge light source via multimeter
 ![test](/uploads/2010/06/solar-test.jpg "solar-test")
