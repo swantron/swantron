@@ -48,3 +48,5 @@ So now it does [all 50 and D.C.](https://drivetron.app/driving-hours-by-state), 
 Next.js static site on Firebase. Installs on a phone and works offline.. drives started in a dead zone sync when the signal comes back.
 
 So far the only family on it is ours. Emma has 48 hours to go.
+
+**Update, December:** We're not the only family anymore. Other families in other states are logging drives on it now.
